@@ -1,0 +1,26 @@
+{
+  "name": "jo-public",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Clean-room public demo of a synthetic personal AI memory workspace.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "validate": "tsx scripts/validate.ts"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
